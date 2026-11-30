@@ -239,5 +239,3 @@ uten at noen piksler tegnes om.
 skaden kommer fra nivået på smia, og elementet til et våpen fra navnet. Studio
 sier _hva_ ting er, og reglene ligger i `src/game/`.
 
-Arrangerer du kalenderen? Se [docs/arrangor.md](docs/arrangor.md). Hvordan
-«Hvem er med» virker, står i [docs/fellesskap.md](docs/fellesskap.md).
