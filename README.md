@@ -55,8 +55,8 @@ Alle versjoner virker. Det viktige er at du får et svar.
 - **Windows:** last ned fra [git-scm.com](https://git-scm.com). Trykk Next
   hele veien, og åpne en ny PowerShell etterpå.
 
-**Vil du slippe git, hopper du over dette steget og laster ned en ZIP i neste.
-**
+**Vil du slippe git, hopper du over dette steget og laster ned en ZIP i neste.**
+
 ### 4. Hent spillet
 
 **Med git:**
